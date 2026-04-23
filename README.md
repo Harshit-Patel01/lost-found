@@ -12,7 +12,7 @@ A modern, full-stack MERN application for managing lost and found items with a b
 - Protected routes with authentication middleware
 - Real-time form validation
 
-## 🛠 Tech Stack
+## Tech Stack
 
 **Backend:**
 - Node.js & Express.js
