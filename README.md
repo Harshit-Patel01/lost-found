@@ -2,15 +2,15 @@
 
 A modern, full-stack MERN application for managing lost and found items with a beautiful, animated UI.
 
-## ✨ Features
+## Features
 
-- 🔐 Secure user authentication with JWT
-- ➕ Add, view, update, and delete lost/found items
-- 🔍 Search items by name
-- 🎨 Modern, animated UI with gradient themes
-- 📱 Fully responsive design
-- 🔒 Protected routes with authentication middleware
-- ⚡ Real-time form validation
+- Secure user authentication with JWT
+- Add, view, update, and delete lost/found items
+- Search items by name
+- Modern, animated UI with gradient themes
+- Fully responsive design
+- Protected routes with authentication middleware
+- Real-time form validation
 
 ## 🛠 Tech Stack
 
@@ -29,7 +29,7 @@ A modern, full-stack MERN application for managing lost and found items with a b
 - Inter font family
 - Gradient backgrounds
 
-## 🚀 Installation
+## Installation
 
 ### Prerequisites
 - Node.js (v14 or higher)
@@ -94,7 +94,7 @@ Application will open at `http://localhost:3000`
 - `DELETE /api/items/:id` - Delete item
 - `GET /api/items/search?name=xyz` - Search items
 
-## 🎯 Usage
+## Usage
 
 1. **Register**: Create a new account with name, email, and password
 2. **Login**: Sign in with your credentials
@@ -105,7 +105,7 @@ Application will open at `http://localhost:3000`
    - Update or delete your own items
 4. **Logout**: Securely logout when done
 
-## 🔒 Security Features
+## Security Features
 
 - Password hashing with bcrypt (10 rounds)
 - JWT token authentication (24h expiry)
@@ -115,7 +115,7 @@ Application will open at `http://localhost:3000`
 - Input validation
 - Error handling for unauthorized access
 
-## 🎨 UI Features
+## UI Features
 
 - Modern gradient backgrounds with animations
 - Smooth transitions and hover effects
@@ -126,7 +126,7 @@ Application will open at `http://localhost:3000`
 - Badge system for Lost/Found items
 - Glassmorphism effects
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 lost-found/
@@ -162,7 +162,7 @@ lost-found/
     └── package.json
 ```
 
-## 🌟 Key Highlights
+## Key Highlights
 
 - **Modern Design**: Inspired by contemporary web design trends
 - **Smooth Animations**: Subtle animations enhance user experience
@@ -170,18 +170,8 @@ lost-found/
 - **Error Handling**: Comprehensive error messages
 - **User Experience**: Intuitive interface with clear feedback
 
-## 📝 License
+## License
 
 This project is created for educational purposes.
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome!
-
-## 👨‍💻 Author
-
-Created as a MERN stack demonstration project.
-
----
 
 **Note**: Make sure MongoDB is running before starting the backend server. Update the `.env` file with your actual MongoDB connection string and JWT secret.
